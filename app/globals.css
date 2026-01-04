@@ -10,6 +10,32 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  
+  /* Colors from index.html */
+  --color-primary: #0CCE6B;
+  --color-primary-dark: lch(from var(--color-primary) calc(l - 20) c h);
+  --color-background-light: #FFFFFF;
+  --color-background-dark: #0f1115;
+  --color-surface-light: #F9FAFB;
+  --color-surface-dark: #181a1f;
+  --color-charcoal: #363537;
+  
+  /* Font families - Inter */
+  --font-family-sans: Inter, sans-serif;
+  --font-family-display: Inter, sans-serif;
+  
+  /* Border radius - sharp edges */
+  --radius: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-2xl: 0px;
+  --radius-3xl: 0px;
+  --radius-full: 9999px;
+  
+  /* Box shadows */
+  --shadow-nav: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,5 +48,22 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: Inter, sans-serif;
+}
+
+/* Custom utility classes from index.html */
+.text-balance {
+  text-wrap: balance;
+}
+
+.rounded-none-important {
+  border-radius: 0 !important;
+}
+
+details > summary {
+  list-style: none;
+}
+
+details > summary::-webkit-details-marker {
+  display: none;
 }
